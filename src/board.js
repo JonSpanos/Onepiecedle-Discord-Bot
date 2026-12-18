@@ -105,7 +105,6 @@ export async function pushGuessToRow(characterEvaluation) {
     game_state.rowEmoji += curr_emoji
   }
 
-  game_state.rowEmoji += curr_emoji
   game_state.rowEmoji += "\n"
 
   // If correct guess
